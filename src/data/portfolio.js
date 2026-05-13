@@ -4,20 +4,20 @@
 
 /** Placeholder social URLs — replace with your real profiles */
 const PLACEHOLDER = {
-  youtubeMain: 'https://www.youtube.com/@your-channel-placeholder',
-  youtubeEducation: 'https://www.youtube.com/@your-education-channel-placeholder',
-  youtubeTechnology: 'https://www.youtube.com/@your-tech-channel-placeholder',
-  email: 'hello@example.com',
-  github: 'https://github.com/your-github-placeholder',
-  /** Swap for a real deploy preview when you ship */
-  liveDemo: 'https://example.com',
-  linkedin: 'https://www.linkedin.com/in/your-linkedin-placeholder',
+  youtubeMain: 'https://www.youtube.com/@utpalexplains',
+  youtubeEducation: 'https://www.youtube.com/@utpalexplains',
+  youtubeTechnology: 'https://www.youtube.com/@BuildWithUtpal',
+  email: 'utpalkant797@gmail.com',
+  github: 'https://github.com/nameisutpal',
+  
+  liveDemo: 'https://my-portfolio-eta-sandy-6tmova8mfl.vercel.app/',
+  linkedin: 'https://www.linkedin.com/in/utpal-kant-tiwary/',
 }
 
 /** Static files in Vite `public/` — add `resume.pdf` and optionally set `profilePhoto` */
 export const assets = {
   resumePdf: '/resume.pdf',
-  profilePhoto: null,
+  profilePhoto: '/profile.png',
 }
 
 export const site = {
