@@ -4,7 +4,7 @@
 
 /** Placeholder social URLs — replace with your real profiles */
 const PLACEHOLDER = {
-  youtubeMain: 'https://www.youtube.com/@utpalexplains',
+  youtubeMain: 'https://www.youtube.com/@BuildWithUtpal',
   youtubeEducation: 'https://www.youtube.com/@utpalexplains',
   youtubeTechnology: 'https://www.youtube.com/@BuildWithUtpal',
   email: 'utpalkant797@gmail.com',
