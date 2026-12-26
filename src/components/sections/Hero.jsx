@@ -116,7 +116,9 @@ export function Hero() {
           <div className="motion-safe:animate-fade-in-up animation-delay-300 mt-8 w-full max-w-md lg:mt-9">
             <SocialLinks align="center" className="lg:justify-start" />
           </div>
-
+          <div className="mt-6 w-full max-w-md rounded-2xl border border-white/10 bg-white/5 p-4 text-left">
+            Voice introduction<audio controls preload="none" className="mt-2 block w-full" aria-label="Voice introduction" src="/ElevenLabs_2026-12-26T07_39_02_Utpal_ivc_s50_sim75_v4.mp3" />
+          </div>
           <div className="motion-safe:animate-fade-in-up animation-delay-500 mt-8 flex w-full max-w-lg flex-col gap-3 sm:max-w-none sm:flex-row sm:flex-wrap sm:items-center sm:justify-center lg:mt-9 lg:justify-start">
             <DownloadResumeButton variant="ghost" className="w-full sm:w-auto sm:min-w-[11rem]" />
             <div className="relative w-full sm:w-auto sm:min-w-[220px]">
