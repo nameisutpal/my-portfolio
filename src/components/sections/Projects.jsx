@@ -17,6 +17,11 @@ const THUMB_STYLES = {
     glow: 'bg-emerald-400/20',
     label: 'Data viz',
   },
+  game: {
+    wrap: 'from-amber-500/35 via-orange-950/80 to-zinc-950',
+    glow: 'bg-amber-400/20',
+    label: 'Bangle Bazaar',
+  },
   edu: {
     wrap: 'from-amber-500/35 via-orange-950/75 to-zinc-950',
     glow: 'bg-amber-400/18',
@@ -45,8 +50,19 @@ function ExternalIcon({ className }) {
   )
 }
 
-function ProjectThumbnail({ variant, category, className = '' }) {
+function ProjectThumbnail({ variant, category, image, imageAlt, className = '' }) {
   const t = THUMB_STYLES[variant] ?? THUMB_STYLES.web
+
+  if (image) {
+    return (
+      <div className={`relative aspect-[16/9] overflow-hidden bg-zinc-950 ${className}`}>
+        <img src={image} alt={imageAlt} loading="lazy" className="h-full w-full object-contain" />
+        <span className="absolute left-3 top-3 rounded-full bg-black/80 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-white">
+          Test build
+        </span>
+      </div>
+    )
+  }
 
   return (
     <div
@@ -104,6 +120,8 @@ export function Projects() {
                   <ProjectThumbnail
                     variant={project.thumbnail}
                     category={project.category}
+                    image={project.image}
+                    imageAlt={project.imageAlt}
                     className="group-hover:scale-[1.02]"
                   />
 
@@ -111,6 +129,11 @@ export function Projects() {
                     <h3 className="text-lg font-semibold tracking-tight text-white sm:text-xl">
                       {project.title}
                     </h3>
+                    {project.status && (
+                      <p className="mt-2 text-xs font-semibold uppercase tracking-wide text-amber-300">
+                        {project.status}
+                      </p>
+                    )}
                     <p className="mt-2 flex-1 text-sm leading-relaxed text-zinc-400 sm:text-[0.9375rem] sm:leading-relaxed">
                       {project.description}
                     </p>
@@ -126,15 +149,15 @@ export function Projects() {
                     </ul>
 
                     <div className="mt-6 flex flex-wrap gap-3 border-t border-white/[0.06] pt-5">
-                      <a
+                      {project.github && (<a
                         href={project.github}
                         target="_blank"
                         rel="noreferrer"
                         className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl border border-white/[0.1] bg-white/[0.04] px-4 py-2.5 text-sm font-semibold text-white outline-none transition hover:border-white/20 hover:bg-white/[0.09] focus-visible:ring-2 focus-visible:ring-purple-400/70 focus-visible:ring-offset-2 focus-visible:ring-offset-zinc-950 sm:flex-initial sm:min-w-[8.5rem]"
                       >
                         <GitHubIcon className="h-4 w-4 opacity-90" />
-                        GitHub
-                      </a>
+                        {project.githubLabel ?? 'GitHub'}
+                      </a>)}
                       <a
                         href={project.live}
                         target="_blank"
@@ -142,7 +165,7 @@ export function Projects() {
                         className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-purple-600 to-violet-600 px-4 py-2.5 text-sm font-semibold text-white shadow-lg shadow-purple-950/40 ring-1 ring-white/10 outline-none transition hover:from-purple-500 hover:to-violet-500 hover:shadow-purple-900/50 focus-visible:ring-2 focus-visible:ring-purple-300/90 focus-visible:ring-offset-2 focus-visible:ring-offset-zinc-950 sm:flex-initial sm:min-w-[8.5rem]"
                       >
                         <ExternalIcon className="h-4 w-4 opacity-95" />
-                        Live demo
+                        {project.liveLabel ?? 'Live demo'}
                       </a>
                     </div>
                   </div>

@@ -212,7 +212,7 @@ export const projectsMeta = {
   eyebrow: 'Selected work',
   title: 'Projects',
   subtitle:
-    'Product-shaped builds across AI tooling, web apps, analytics, and education—swap links when each repo ships.',
+    'Selected builds across Windows utilities, games, AI tooling, web apps, analytics, and education.',
 }
 
 /**
@@ -220,6 +220,32 @@ export const projectsMeta = {
  * github / live: placeholder URLs — replace per repository and deployment
  */
 export const projects = [
+  {
+    title: 'SafeSpace PC Cleaner',
+    category: 'Windows utility',
+    status: 'Microsoft Store certification pending',
+    description:
+      'A free, local-first storage review utility for Windows. Review exact duplicates, large files and files by modification date; choose supported quarantine, verified cross-drive moves and restoration with local recovery receipts. 85 source regression tests passed (one Windows privilege-related skip). Public installation is pending certification and final Windows testing.',
+    tags: ['Windows', 'Python', 'File safety', 'Software QA'],
+    thumbnail: 'data',
+    image: '/safespace-dashboard.png',
+    imageAlt: 'SafeSpace v0.2.3 test-build dashboard before scanning any folders',
+    github: 'https://github.com/nameisutpal/SafeSpace-PC-Cleaner-Releases',
+    githubLabel: 'Release info',
+    live: 'https://safespace-pc-cleaner-utpal.vercel.app/',
+    liveLabel: 'Project website',
+  },
+  {
+    title: 'Bangle Bazaar',
+    category: 'Android game',
+    status: 'Private development build',
+    description:
+      'A landscape Android puzzle and story game built in Godot. Customers place bangle orders, players solve colour-sorting puzzles and travel to the bazaar. The project emphasizes progression, save compatibility, mobile UX and iteration through playtesting. Current builds are private tests; not yet available on Google Play.',
+    tags: ['Godot', 'GDScript', 'Android', 'Game QA'],
+    thumbnail: 'game',
+    live: 'https://www.linkedin.com/posts/utpal-kant-tiwary_godot-gameplaydevelopment-gamesystems-share-7541806742028894208-SwYS/',
+    liveLabel: 'Development log',
+  },
   {
     title: 'AI Learning Dashboard',
     category: 'AI Tools',
