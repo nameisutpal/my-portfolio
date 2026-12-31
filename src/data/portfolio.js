@@ -249,13 +249,13 @@ export const projects = [
   {
     title: 'AI Learning Dashboard',
     category: 'AI Tools',
-    status: 'Restricted preview - Vercel sign-in required',
+    status: 'Public preview - app sign-in or registration required',
     description:
       'Modern productivity and learning dashboard with study tracking, AI-assisted workflows, analytics cards, and responsive UI.',
     tags: ['React', 'Tailwind', 'AI UI', 'Dashboard'],
     thumbnail: 'ai',
     github: PLACEHOLDER.github,
-    live: 'https://ai-learning-dashboard-3dun53o9b-nameisutpals-projects.vercel.app/login',
+    live: 'https://ai-learning-dashboard-eight.vercel.app/login',
     liveLabel: 'Open dashboard',
   },
   {
